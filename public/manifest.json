@@ -1,21 +1,18 @@
 {
-  "name": "aiThss - Bio & Portfolio",
+  "name": "Nguyễn Danh Thái · aiThss Studio",
   "short_name": "aiThss Bio",
-  "description": "Website Bio cá nhân hiện đại và kho dự án công nghệ của aiThss",
+  "description": "Personal Flagship Bio & Hệ sinh thái sản phẩm của Nguyễn Danh Thái (aiThss)",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#090a0f",
-  "theme_color": "#090a0f",
+  "background_color": "#07080c",
+  "theme_color": "#07080c",
   "icons": [
     {
-      "src": "/assets/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/assets/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }

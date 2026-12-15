@@ -1,26 +1,40 @@
 {
-  "name": "bio",
-  "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
+  "name": "aithss-bio",
+  "version": "2.0.0",
+  "description": "Nguyễn Danh Thái (aiThss) — Personal Flagship Studio Bio & Product Showcase (danhthai.id.vn)",
+  "type": "module",
   "scripts": {
-    "test": "node --test test/api.test.js",
-    "start": "node server.js"
+    "dev:server": "node server/index.mjs",
+    "dev:client": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "node server/index.mjs",
+    "test": "node --test test/api.test.mjs",
+    "verify:music": "node scripts/verify-music.mjs"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aithss/bio.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/aithss/bio/issues"
-  },
-  "homepage": "https://github.com/aithss/bio#readme",
+  "author": "Nguyễn Danh Thái (aiThss)",
+  "license": "MIT",
   "dependencies": {
     "cors": "^2.8.6",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "framer-motion": "^12.9.0",
+    "lucide-react": "^0.511.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.5",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.5",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
   }
 }

@@ -1,67 +1,51 @@
-const CACHE_NAME = 'aithss-bio-v6';
-const ASSETS = [
-  '/',
-  '/index.html',
-  '/vendor/phosphor/regular/style.css?v=2.1.2',
-  '/vendor/phosphor/regular/Phosphor.woff2',
-  '/vendor/phosphor/fill/style.css?v=2.1.2',
-  '/vendor/phosphor/fill/Phosphor-Fill.woff2',
-  '/css/style.css?v=5',
-  '/css/admin.css?v=5',
-  '/js/icons.js?v=5',
-  '/js/qr.js',
-  '/js/app.js?v=5',
-  '/js/admin.js?v=5',
-  '/manifest.json',
-  '/assets/favicon.svg',
-  '/assets/icon-192.png',
-  '/assets/icon-512.png'
-];
+// Lean, safe PWA Service Worker — static assets only, never caches /api/*
+const CACHE_NAME = 'aithss-bio-v2-shell';
+const SHELL_ASSETS = ['/manifest.json', '/favicon.svg'];
 
-self.addEventListener('install', (e) => {
-  e.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(ASSETS);
-    })
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(SHELL_ASSETS)).catch(() => {}),
   );
   self.skipWaiting();
 });
 
-self.addEventListener('activate', (e) => {
-  e.waitUntil(
-    caches.keys().then((keys) => {
-      return Promise.all(
-        keys.map((k) => {
-          if (k !== CACHE_NAME) return caches.delete(k);
-        })
-      );
-    })
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))),
+    ),
   );
   self.clients.claim();
 });
 
-self.addEventListener('fetch', (e) => {
-  // Pass through API calls to network always
-  if (e.request.url.includes('/api/')) {
-    return;
-  }
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/admin')) return;
 
-  if (e.request.mode === 'navigate') {
-    e.respondWith(
-      fetch(e.request)
-        .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
-          return response;
-        })
-        .catch(() => caches.match('/index.html'))
+  // Network-first for HTML navigations so deploys appear immediately
+  if (req.mode === 'navigate') {
+    event.respondWith(
+      fetch(req).catch(() => caches.match('/index.html')),
     );
     return;
   }
 
-  e.respondWith(
-    caches.match(e.request).then((res) => {
-      return res || fetch(e.request).catch(() => caches.match('/'));
-    })
-  );
+  // Stale-while-revalidate for static assets
+  if (url.pathname.startsWith('/assets/') || SHELL_ASSETS.includes(url.pathname)) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then(async (cache) => {
+        const cached = await cache.match(req);
+        const fetched = fetch(req)
+          .then((res) => {
+            if (res.ok) cache.put(req, res.clone());
+            return res;
+          })
+          .catch(() => cached);
+        return cached || fetched;
+      }),
+    );
+  }
 });

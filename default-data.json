@@ -1,25 +1,33 @@
 {
-  "adminPinHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+  "schemaVersion": 2,
   "profile": {
-    "name": "aiThss",
+    "name": "Nguyễn Danh Thái",
+    "brand": "aiThss",
     "handle": "@aithss",
-    "bio": "Full-stack Developer & Creative Technologist. Xây dựng giải pháp AI & trải nghiệm web hiện đại.",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80",
+    "role": "Full-stack Engineer · Indie Product Builder",
+    "bio": "Xây dựng các sản phẩm web, ứng dụng Android và công cụ hệ thống thực tế — tập trung vào hiệu năng, bảo mật và trải nghiệm tối giản đẳng cấp thương mại.",
+    "avatar": "https://avatars.githubusercontent.com/u/88617635?v=4",
+    "location": "Hà Nội, Việt Nam",
+    "domain": "danhthai.id.vn",
+    "verified": true,
+    "defaultTheme": "dark",
+    "seasonalEffects": true,
     "status": {
-      "text": "Sẵn sàng nhận dự án",
-      "dotColor": "#10b981",
+      "text": "Sẵn sàng hợp tác dự án",
+      "color": "#34d399",
       "visible": true
     },
-    "location": "Hà Nội, Việt Nam",
-    "verified": true,
-    "theme": "cyber-dark",
-    "backgroundEffect": "aurora",
-    "soundEnabled": true
+    "metrics": [
+      { "label": "Sản phẩm sống", "value": "5+" },
+      { "label": "Hệ sinh thái", "value": "Web · APK · Rust" },
+      { "label": "Trực tuyến", "value": "99.9%" }
+    ]
   },
   "socials": [
     {
       "id": "telegram",
       "name": "Telegram",
+      "handle": "@aithss",
       "url": "https://t.me/aithss",
       "icon": "telegram",
       "active": true
@@ -27,141 +35,377 @@
     {
       "id": "github",
       "name": "GitHub",
+      "handle": "github.com/aithss",
       "url": "https://github.com/aithss",
       "icon": "github",
       "active": true
     },
     {
-      "id": "facebook",
-      "name": "Facebook",
-      "url": "https://facebook.com",
-      "icon": "facebook",
-      "active": true
-    },
-    {
-      "id": "zalo",
-      "name": "Zalo",
-      "url": "https://zalo.me",
-      "icon": "zalo",
-      "active": true
-    },
-    {
-      "id": "tiktok",
-      "name": "TikTok",
-      "url": "https://tiktok.com",
-      "icon": "tiktok",
-      "active": true
-    },
-    {
-      "id": "youtube",
-      "name": "YouTube",
-      "url": "https://youtube.com",
-      "icon": "youtube",
-      "active": false
-    },
-    {
       "id": "email",
       "name": "Email",
-      "url": "mailto:contact@aithss.dev",
+      "handle": "duongdanh245@gmail.com",
+      "url": "mailto:duongdanh245@gmail.com",
       "icon": "mail",
       "active": true
     }
   ],
   "donate": {
     "enabled": true,
-    "bankId": "MB",
-    "accountNo": "0388888888",
-    "accountName": "DUONG DANH THANG",
-    "momoPhone": "0388888888",
-    "title": "Ủng hộ dự án",
-    "subtitle": "Quét mã VietQR hoặc MoMo để ủng hộ tác giả"
+    "bankId": "TCB",
+    "bankName": "Techcombank",
+    "accountNo": "88368686899999",
+    "accountName": "NGUYEN DANH THAI",
+    "note": "Ung ho aiThss",
+    "title": "Đồng hành & Ủng hộ dự án",
+    "subtitle": "Quét mã VietQR Techcombank hoặc sao chép số tài khoản để tiếp sức duy trì máy chủ và các sản phẩm miễn phí."
   },
-  "music": {
-    "enabled": true,
-    "title": "Lofi Chill Beats",
-    "artist": "Relaxing Flow",
-    "audioUrl": "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112191.mp3",
-    "youtubeUrl": "",
-    "autoplay": false
-  },
-  "categories": [
+  "showcases": [
     {
-      "id": "all",
-      "name": "Tất cả"
+      "id": "sc-couple",
+      "slug": "couple",
+      "name": "Check IN Love",
+      "domain": "couple.io.vn",
+      "liveUrl": "https://couple.io.vn",
+      "repoUrl": "https://github.com/aiThss/check-in-love",
+      "downloadUrl": "https://github.com/aiThss/check-in-love/releases/latest",
+      "badge": "PWA · Android APK",
+      "status": "Live Production",
+      "accent": "#f43f5e",
+      "tagline": "Không gian riêng tư lưu giữ khoảnh khắc, bản đồ hẹn hò và trò chuyện cho hai người.",
+      "summary": "Check IN Love được thiết kế dành riêng cho các cặp đôi muốn xây dựng nhật ký kỷ niệm trực quan — tích hợp check-in ảnh theo vị trí, bản đồ hành trình yêu, đếm ngày yêu và trợ lý tương tác thông minh trên cả Web PWA lẫn ứng dụng Android.",
+      "highlights": [
+        "Check-in khoảnh khắc kèm ảnh, tâm trạng và dấu mốc thời gian thực",
+        "Bản đồ hẹn hò lưu lại toàn bộ địa điểm hai người từng đi qua",
+        "Nhắn tin riêng tư tức thời, gợi ý hoạt động ngẫu nhiên cho cặp đôi",
+        "Cài đặt mượt như ứng dụng gốc qua PWA hoặc file Android APK chính thức"
+      ],
+      "stack": ["React", "TypeScript", "Cloudflare Workers", "PWA", "Android APK"],
+      "featured": true,
+      "active": true,
+      "clicks": 0
     },
     {
-      "id": "featured",
-      "name": "Nổi bật"
+      "id": "sc-finance",
+      "slug": "finance",
+      "name": "Túi Nhỏ · Tài chính",
+      "domain": "finance.aiths.cloud",
+      "liveUrl": "https://finance.aiths.cloud",
+      "repoUrl": "https://github.com/aiThss/finance",
+      "downloadUrl": "https://github.com/aiThss/finance/releases/latest",
+      "badge": "Local-First · APK",
+      "status": "Live Production",
+      "accent": "#10b981",
+      "tagline": "Quản lý thu chi cá nhân tiếng Việt — 100% riêng tư, lưu ngay trên thiết bị không cần tài khoản.",
+      "summary": "Túi Nhỏ giải quyết bài toán ghi chép tài chính nhanh gọn trên điện thoại mà không đánh đổi quyền riêng tư. Toàn bộ dữ liệu nằm trên IndexedDB cục bộ, mở là ghi ngay, hỗ trợ sao lưu/khôi phục JSON chủ động và có bản đóng gói Android APK qua Capacitor 8.",
+      "highlights": [
+        "Hoạt động 100% offline trên thiết bị, không đăng nhập, không thu thập dữ liệu",
+        "Ghi chép thu chi tiếng Việt siêu tốc, phân loại trực quan theo ví & danh mục",
+        "Biểu đồ tổng quan dòng tiền rõ ràng, tối ưu thao tác một tay trên di động",
+        "Xuất/nhập tệp sao lưu JSON an toàn khi chuyển đổi thiết bị mới"
+      ],
+      "stack": ["React", "Vite", "Capacitor 8", "IndexedDB", "PWA"],
+      "featured": true,
+      "active": true,
+      "clicks": 0
     },
     {
-      "id": "projects",
-      "name": "Dự án"
+      "id": "sc-learn-eng",
+      "slug": "learn-eng",
+      "name": "EnglishUp · AI",
+      "domain": "github.com/aiThss/Learn-eng",
+      "liveUrl": "https://github.com/aiThss/Learn-eng",
+      "repoUrl": "https://github.com/aiThss/Learn-eng",
+      "downloadUrl": "https://github.com/aiThss/Learn-eng/tree/main/releases",
+      "badge": "Gemini AI · APK",
+      "status": "Open Release",
+      "accent": "#38bdf8",
+      "tagline": "Lộ trình tự học tiếng Anh thông minh từ nền tảng A0 đến B1 có trợ lý AI đồng hành.",
+      "summary": "EnglishUp kết hợp phương pháp luyện tập theo lộ trình rõ ràng với mô hình AI Gemini giúp người học luyện từ vựng, ngữ cảnh giao tiếp và phản xạ thực tế mỗi ngày ngay trên trình duyệt PWA hoặc điện thoại Android.",
+      "highlights": [
+        "Lộ trình phân tầng bài bản từ mất gốc A0 lên giao tiếp tự tin B1",
+        "Tích hợp Gemini AI giải thích ngữ cảnh, sửa lỗi và gợi ý luyện tập",
+        "Giao diện gọn sạch, học nhanh mọi lúc theo từng phiên ngắn trên di động",
+        "Mã nguồn mở giấy phép MIT kèm bản cài đặt Android APK sẵn dùng"
+      ],
+      "stack": ["PWA", "Android APK", "Gemini AI", "TypeScript"],
+      "featured": true,
+      "active": true,
+      "clicks": 0
     },
     {
-      "id": "social",
-      "name": "Mạng xã hội"
+      "id": "sc-oneplus",
+      "slug": "oneplus",
+      "name": "Kho ROM Việt",
+      "domain": "oneplus.aiths.cloud",
+      "liveUrl": "https://oneplus.aiths.cloud",
+      "repoUrl": "https://github.com/aiThss/rom-oneplus",
+      "downloadUrl": "",
+      "badge": "Firmware Hub",
+      "status": "Live Production",
+      "accent": "#f59e0b",
+      "tagline": "Cổng tra cứu ROM, Firmware & Recovery tiếng Việt tốc độ cao, tải thẳng từ nguồn gốc.",
+      "summary": "Kho ROM Việt tổng hợp metadata, changelog tiếng Việt, mã kiểm tra checksum và liên kết tải trực tiếp từ máy chủ gốc cho cộng đồng sử dụng thiết bị OnePlus & Android tại Việt Nam.",
+      "highlights": [
+        "Tra cứu nhanh theo dòng máy, khu vực bản ROM và phiên bản hệ điều hành",
+        "Ghi chú thay đổi (Changelog) biên tập tiếng Việt dễ hiểu, minh bạch checksum",
+        "Liên kết tải trực tiếp từ nguồn chính hãng/mirror chuẩn không qua quảng cáo",
+        "Cập nhật đồng bộ nguồn tự động và quản trị tập trung trên hạ tầng bảo mật"
+      ],
+      "stack": ["Node.js", "Docker", "Traefik", "REST API"],
+      "featured": false,
+      "active": true,
+      "clicks": 0
     },
     {
-      "id": "services",
-      "name": "Liên hệ & Dịch vụ"
+      "id": "sc-manager",
+      "slug": "aiths-manager",
+      "name": "aiths-manager",
+      "domain": "github.com/aiThss/aiths-manager",
+      "liveUrl": "https://github.com/aiThss/aiths-manager",
+      "repoUrl": "https://github.com/aiThss/aiths-manager",
+      "downloadUrl": "https://github.com/aiThss/aiths-manager/releases",
+      "badge": "Rust · Windows x64",
+      "status": "Open Source",
+      "accent": "#a78bfa",
+      "tagline": "Trình quản lý tệp tốc độ cao cho Windows x64 trên nền Rust/Arke với tiếng Việt chuyên sâu.",
+      "summary": "Được xây dựng để thay thế trải nghiệm quản lý tệp mặc định nặng nề trên Windows, aiths-manager tận dụng sức mạnh native của Rust để đạt độ phản hồi tức thì, tìm kiếm nhanh và hỗ trợ bản địa hóa tiếng Việt tự nhiên.",
+      "highlights": [
+        "Khởi chạy gần như tức thì, tiêu thụ RAM cực thấp nhờ nhân Rust native",
+        "Hỗ trợ điều hướng bàn phím, tab làm việc và thao tác tệp tốc độ cao",
+        "Bản địa hóa giao diện tiếng Việt chuyên sâu dành cho người dùng Windows x64",
+        "Phát hành công khai trên GitHub cho cộng đồng lập trình và power user"
+      ],
+      "stack": ["Rust", "Arke", "Windows x64", "Desktop App"],
+      "featured": false,
+      "active": true,
+      "clicks": 0
     }
+  ],
+  "categories": [
+    { "id": "all", "name": "Tất cả" },
+    { "id": "products", "name": "Sản phẩm sống" },
+    { "id": "opensource", "name": "Mã nguồn mở" },
+    { "id": "contact", "name": "Hợp tác & Liên hệ" }
   ],
   "links": [
     {
-      "id": "link-1",
-      "title": "Portfolio & dự án công nghệ",
-      "subtitle": "Các sản phẩm AI, web app và dự án mã nguồn mở",
-      "url": "https://github.com/aithss",
-      "category": "projects",
-      "badge": "Nổi bật",
-      "badgeColor": "#f43f5e",
-      "icon": "code",
+      "id": "lnk-telegram",
+      "title": "Trao đổi dự án qua Telegram",
+      "subtitle": "Phản hồi nhanh nhất về hợp tác phát triển web, app & công cụ tự động hóa",
+      "url": "https://t.me/aithss",
+      "category": "contact",
+      "badge": "Nhanh nhất",
+      "badgeColor": "#38bdf8",
+      "icon": "telegram",
       "featured": true,
       "active": true,
-      "clicks": 188
+      "clicks": 0
     },
     {
-      "id": "link-2",
-      "title": "Nhắn tin qua Telegram",
-      "subtitle": "Trao đổi công việc, hợp tác dự án hoặc hỗ trợ kỹ thuật",
-      "url": "https://t.me/aithss",
-      "category": "services",
-      "badge": "Trực tuyến",
-      "badgeColor": "#06b6d4",
-      "icon": "telegram",
-      "featured": false,
-      "active": true,
-      "clicks": 112
-    },
-    {
-      "id": "link-3",
-      "title": "Kho mã nguồn GitHub",
-      "subtitle": "Dự án mã nguồn mở, công cụ tự động hóa và tiện ích",
+      "id": "lnk-github",
+      "title": "Hệ sinh thái mã nguồn GitHub",
+      "subtitle": "Khám phá các kho mã nguồn mở công khai, bản phát hành APK & ứng dụng Rust",
       "url": "https://github.com/aithss",
-      "category": "projects",
-      "badge": "GitHub",
-      "badgeColor": "#8b5cf6",
+      "category": "opensource",
+      "badge": "Open Source",
+      "badgeColor": "#a78bfa",
       "icon": "github",
       "featured": false,
       "active": true,
-      "clicks": 76
+      "clicks": 0
     },
     {
-      "id": "link-4",
-      "title": "Ủng hộ các dự án độc lập",
-      "subtitle": "Giúp duy trì máy chủ và phát triển thêm sản phẩm miễn phí",
+      "id": "lnk-email",
+      "title": "Gửi đề xuất hợp tác qua Email",
+      "subtitle": "duongdanh245@gmail.com · Trao đổi tài liệu kỹ thuật & báo giá triển khai",
+      "url": "mailto:duongdanh245@gmail.com",
+      "category": "contact",
+      "badge": "Thương mại",
+      "badgeColor": "#34d399",
+      "icon": "mail",
+      "featured": false,
+      "active": true,
+      "clicks": 0
+    },
+    {
+      "id": "lnk-donate",
+      "title": "Mời mình một ly cà phê (VietQR)",
+      "subtitle": "Techcombank · 88368686899999 · Tiếp thêm động lực cho các dự án cộng đồng",
       "url": "#donate",
-      "category": "services",
-      "badge": "Ủng hộ",
-      "badgeColor": "#eab308",
+      "category": "contact",
+      "badge": "VietQR",
+      "badgeColor": "#f59e0b",
       "icon": "coffee",
       "featured": false,
       "active": true,
-      "clicks": 45
+      "clicks": 0
     }
   ],
+  "music": {
+    "enabled": true,
+    "autoDetectMonth": true,
+    "overrideMonth": null,
+    "monthlyPlaylists": {
+      "1": {
+        "month": 1,
+        "name": "Tháng 1 · Khởi Đầu & Xuân Sang",
+        "vibe": "Tết đoàn viên, năng lượng năm mới & khởi hành rực rỡ",
+        "accent": "#f43f5e",
+        "tracks": [
+          { "id": "m1-1", "title": "Happy New Year", "artist": "ABBA", "youtubeId": "3Uo0JAUWijM", "audioUrl": "", "tag": "New Year" },
+          { "id": "m1-2", "title": "Đi Về Nhà", "artist": "Đen x JustaTee", "youtubeId": "vTJdVE_gjI0", "audioUrl": "", "tag": "Tết Việt" },
+          { "id": "m1-3", "title": "Tết Đong Đầy", "artist": "Kay Trần x Nguyễn Khoa", "youtubeId": "gOtfJ151ue4", "audioUrl": "", "tag": "Xuân vui" },
+          { "id": "m1-4", "title": "Chuyện Cũ Bỏ Qua", "artist": "Minh Hằng", "youtubeId": "iUcafIcddaI", "audioUrl": "", "tag": "Tết Việt" },
+          { "id": "m1-5", "title": "Đi Để Trở Về", "artist": "Soobin Hoàng Sơn", "youtubeId": "iy53wPnNCYU", "audioUrl": "", "tag": "Hành trình" }
+        ]
+      },
+      "2": {
+        "month": 2,
+        "name": "Tháng 2 · Mùa Yêu & Sắc Xuân",
+        "vibe": "Ngọt ngào lễ tình nhân, nắng xuân dịu nhẹ",
+        "accent": "#fb7185",
+        "tracks": [
+          { "id": "m2-1", "title": "Die With A Smile", "artist": "Lady Gaga & Bruno Mars", "youtubeId": "kPa7bsKwL-c", "audioUrl": "", "tag": "US-UK" },
+          { "id": "m2-2", "title": "Nơi Này Có Anh", "artist": "Sơn Tùng M-TP", "youtubeId": "FN7ALfpGxiI", "audioUrl": "", "tag": "V-Pop" },
+          { "id": "m2-3", "title": "Perfect", "artist": "Ed Sheeran", "youtubeId": "2Vv-BfVoq4g", "audioUrl": "", "tag": "Ballad" },
+          { "id": "m2-4", "title": "Ánh Nắng Của Anh", "artist": "Đức Phúc", "youtubeId": "3UyotSd-Cp4", "audioUrl": "", "tag": "Ngọt ngào" },
+          { "id": "m2-5", "title": "Until I Found You", "artist": "Stephen Sanchez", "youtubeId": "GxldQ9eX2wo", "audioUrl": "", "tag": "Vintage" }
+        ]
+      },
+      "3": {
+        "month": 3,
+        "name": "Tháng 3 · Nắng Nhẹ & Cảm Hứng",
+        "vibe": "Gió xuân mát lành, tập trung sáng tạo & bình minh",
+        "accent": "#34d399",
+        "tracks": [
+          { "id": "m3-1", "title": "Golden Hour", "artist": "JVKE", "youtubeId": "PEM0Vs8jf1w", "audioUrl": "", "tag": "Dreamy" },
+          { "id": "m3-2", "title": "Here Comes The Sun", "artist": "The Beatles", "youtubeId": "KQetemT1sWc", "audioUrl": "", "tag": "Classic" },
+          { "id": "m3-3", "title": "Sunset Lover", "artist": "Petit Biscuit", "youtubeId": "wuCK-oiE3rM", "audioUrl": "", "tag": "Chill" },
+          { "id": "m3-4", "title": "Lover", "artist": "Taylor Swift", "youtubeId": "-BjZmE2gtdo", "audioUrl": "", "tag": "Romantic" },
+          { "id": "m3-5", "title": "Hẹn Một Mai", "artist": "Bùi Anh Tuấn", "youtubeId": "pX6nutvtDnI", "audioUrl": "", "tag": "Acoustic" }
+        ]
+      },
+      "4": {
+        "month": 4,
+        "name": "Tháng 4 · Mưa Rào & Phố Cũ",
+        "vibe": "Bản tình ca tháng Tư, piano mưa rơi và chiều yên tĩnh",
+        "accent": "#38bdf8",
+        "tracks": [
+          { "id": "m4-1", "title": "Tháng Tư Là Lời Nói Dối Của Em", "artist": "Hà Anh Tuấn", "youtubeId": "UCXao7aTDQM", "audioUrl": "", "tag": "Tháng 4" },
+          { "id": "m4-2", "title": "Kiss The Rain", "artist": "Yiruma", "youtubeId": "imGaOIm5HOk", "audioUrl": "", "tag": "Piano" },
+          { "id": "m4-3", "title": "Yellow", "artist": "Coldplay", "youtubeId": "yKNxeF4KMsY", "audioUrl": "", "tag": "Indie Rock" },
+          { "id": "m4-4", "title": "Spring Day", "artist": "BTS", "youtubeId": "xEeFrLSkMm8", "audioUrl": "", "tag": "Emotional" },
+          { "id": "m4-5", "title": "Daylight", "artist": "David Kushner", "youtubeId": "MoN9ql6Yymw", "audioUrl": "", "tag": "Atmospheric" }
+        ]
+      },
+      "5": {
+        "month": 5,
+        "name": "Tháng 5 · Chớm Hè & Thanh Xuân",
+        "vibe": "Ký ức thanh xuân rực rỡ, năng lượng phóng khoáng",
+        "accent": "#22d3ee",
+        "tracks": [
+          { "id": "m5-1", "title": "Sunflower", "artist": "Post Malone & Swae Lee", "youtubeId": "ApXoWvfEYVU", "audioUrl": "", "tag": "Feel Good" },
+          { "id": "m5-2", "title": "Thanh Xuân", "artist": "Da LAB", "youtubeId": "nCR3dLPp_ig", "audioUrl": "", "tag": "Thanh xuân" },
+          { "id": "m5-3", "title": "Watermelon Sugar", "artist": "Harry Styles", "youtubeId": "E07s5ZYygMg", "audioUrl": "", "tag": "Pop" },
+          { "id": "m5-4", "title": "Gác Lại Âu Lo", "artist": "Da LAB ft. Miu Lê", "youtubeId": "ECxVfrwwTp0", "audioUrl": "", "tag": "V-Pop" },
+          { "id": "m5-5", "title": "Viva La Vida", "artist": "Coldplay", "youtubeId": "dvgZkm1xWPE", "audioUrl": "", "tag": "Anthem" }
+        ]
+      },
+      "6": {
+        "month": 6,
+        "name": "Tháng 6 · Nắng Vàng & Biển Xanh",
+        "vibe": "Roadtrip mùa hạ, nhịp điệu sôi nổi & phóng khoáng",
+        "accent": "#0ea5e9",
+        "tracks": [
+          { "id": "m6-1", "title": "Cruel Summer", "artist": "Taylor Swift", "youtubeId": "ic8j13piAhQ", "audioUrl": "", "tag": "Summer" },
+          { "id": "m6-2", "title": "Đưa Nhau Đi Trốn", "artist": "Đen ft. Linh Cáo", "youtubeId": "5e7e_KZINA4", "audioUrl": "", "tag": "Roadtrip" },
+          { "id": "m6-3", "title": "Espresso", "artist": "Sabrina Carpenter", "youtubeId": "eVli-tstM5E", "audioUrl": "", "tag": "Upbeat" },
+          { "id": "m6-4", "title": "Blinding Lights", "artist": "The Weeknd", "youtubeId": "4NRXx6U8ABQ", "audioUrl": "", "tag": "Synthwave" },
+          { "id": "m6-5", "title": "Something Just Like This", "artist": "The Chainsmokers & Coldplay", "youtubeId": "FM7MFYoylVs", "audioUrl": "", "tag": "EDM Pop" }
+        ]
+      },
+      "7": {
+        "month": 7,
+        "name": "Tháng 7 · Đêm Hè & Chuyến Đi Xa",
+        "vibe": "Nhịp đêm mùa hè, ánh đèn thành phố & tự do",
+        "accent": "#f97316",
+        "tracks": [
+          { "id": "m7-1", "title": "Heat Waves", "artist": "Glass Animals", "youtubeId": "mRD0-GxqHVo", "audioUrl": "", "tag": "Chill Pop" },
+          { "id": "m7-2", "title": "Summer", "artist": "Calvin Harris", "youtubeId": "ebXbLfLACGM", "audioUrl": "", "tag": "Summer" },
+          { "id": "m7-3", "title": "Levitating", "artist": "Dua Lipa", "youtubeId": "TUVcZfQe-Kw", "audioUrl": "", "tag": "Disco Pop" },
+          { "id": "m7-4", "title": "Counting Stars", "artist": "OneRepublic", "youtubeId": "hT_nvWreIhg", "audioUrl": "", "tag": "Energy" },
+          { "id": "m7-5", "title": "See You Again", "artist": "Wiz Khalifa ft. Charlie Puth", "youtubeId": "RgKAFK5djSk", "audioUrl": "", "tag": "Memories" }
+        ]
+      },
+      "8": {
+        "month": 8,
+        "name": "Tháng 8 · Giao Mùa & Chiều Hoàng Hôn",
+        "vibe": "Cuối hạ dịu lại, giai điệu sâu lắng trước thềm thu",
+        "accent": "#f59e0b",
+        "tracks": [
+          { "id": "m8-1", "title": "August", "artist": "Taylor Swift", "youtubeId": "nn_0zPAfyo8", "audioUrl": "", "tag": "August" },
+          { "id": "m8-2", "title": "Birds of a Feather", "artist": "Billie Eilish", "youtubeId": "V9PVRfjEBTI", "audioUrl": "", "tag": "Alt Pop" },
+          { "id": "m8-3", "title": "Có Chàng Trai Viết Lên Cây", "artist": "Phan Mạnh Quỳnh", "youtubeId": "8C8YW6ssMf0", "audioUrl": "", "tag": "Acoustic" },
+          { "id": "m8-4", "title": "Night Changes", "artist": "One Direction", "youtubeId": "syFZfO_wfMQ", "audioUrl": "", "tag": "Nostalgia" },
+          { "id": "m8-5", "title": "Chiều Hôm Ấy", "artist": "JayKii", "youtubeId": "SA35ldy92s0", "audioUrl": "", "tag": "V-Pop" }
+        ]
+      },
+      "9": {
+        "month": 9,
+        "name": "Tháng 9 · Thu Hà Nội & Hoài Niệm",
+        "vibe": "Nắng thu vàng nhẹ, hương hoa sữa & những giai điệu tinh tế",
+        "accent": "#eab308",
+        "tracks": [
+          { "id": "m9-1", "title": "September", "artist": "Earth, Wind & Fire", "youtubeId": "Gs069dndIYk", "audioUrl": "", "tag": "Groove" },
+          { "id": "m9-2", "title": "Nàng Thơ", "artist": "Hoàng Dũng", "youtubeId": "Zzn9-ATB9aU", "audioUrl": "", "tag": "Thu Việt" },
+          { "id": "m9-3", "title": "Wake Me Up When September Ends", "artist": "Green Day", "youtubeId": "NU9JoFKlaZ0", "audioUrl": "", "tag": "Classic" },
+          { "id": "m9-4", "title": "Thinking Out Loud", "artist": "Ed Sheeran", "youtubeId": "lp-EO5I60KA", "audioUrl": "", "tag": "Ballad" },
+          { "id": "m9-5", "title": "Bước Qua Nhau", "artist": "Vũ.", "youtubeId": "ixdSsW5n2rI", "audioUrl": "", "tag": "Indie" }
+        ]
+      },
+      "10": {
+        "month": 10,
+        "name": "Tháng 10 · Gió Heo May & Đêm Sâu",
+        "vibe": "Se lạnh tháng Mười, indie mơ màng và tách trà tối",
+        "accent": "#fb923c",
+        "tracks": [
+          { "id": "m10-1", "title": "Sweater Weather", "artist": "The Neighbourhood", "youtubeId": "GCdwKhTtNNw", "audioUrl": "", "tag": "Autumn" },
+          { "id": "m10-2", "title": "Cardigan", "artist": "Taylor Swift", "youtubeId": "K-a8s8OLBSE", "audioUrl": "", "tag": "Folklore" },
+          { "id": "m10-3", "title": "Shallow", "artist": "Lady Gaga & Bradley Cooper", "youtubeId": "bo_efYhYU2A", "audioUrl": "", "tag": "Acoustic" },
+          { "id": "m10-4", "title": "Space Song", "artist": "Beach House", "youtubeId": "RBtlPT23PTM", "audioUrl": "", "tag": "Dream Pop" },
+          { "id": "m10-5", "title": "Ghost", "artist": "Justin Bieber", "youtubeId": "Fp8msa5uYsc", "audioUrl": "", "tag": "Pop" }
+        ]
+      },
+      "11": {
+        "month": 11,
+        "name": "Tháng 11 · Lập Đông & Ấm Áp",
+        "vibe": "Cơn gió đầu đông, acoustic mộc mạc và ánh đèn vàng",
+        "accent": "#818cf8",
+        "tracks": [
+          { "id": "m11-1", "title": "November Rain", "artist": "Guns N' Roses", "youtubeId": "8SbUC-UaAxE", "audioUrl": "", "tag": "Epic" },
+          { "id": "m11-2", "title": "Đông Kiếm Em", "artist": "Vũ.", "youtubeId": "1XQXxg2pNgc", "audioUrl": "", "tag": "Đầu đông" },
+          { "id": "m11-3", "title": "All Too Well", "artist": "Taylor Swift", "youtubeId": "tollGa3S0o8", "audioUrl": "", "tag": "Acoustic" },
+          { "id": "m11-4", "title": "Let Her Go", "artist": "Passenger", "youtubeId": "RBumgq5yVrA", "audioUrl": "", "tag": "Folk" },
+          { "id": "m11-5", "title": "Someone You Loved", "artist": "Lewis Capaldi", "youtubeId": "zABLecsR5UE", "audioUrl": "", "tag": "Soul" }
+        ]
+      },
+      "12": {
+        "month": 12,
+        "name": "Tháng 12 · Mùa Giáng Sinh & Khép Năm",
+        "vibe": "Ánh đèn Noel ấm áp, tuyết rơi nhẹ & giai điệu lễ hội cuối năm",
+        "accent": "#e2b76d",
+        "tracks": [
+          { "id": "m12-1", "title": "Last Christmas", "artist": "Wham!", "youtubeId": "E8gmARGvPlI", "audioUrl": "", "tag": "Giáng sinh" },
+          { "id": "m12-2", "title": "Snowman", "artist": "Sia", "youtubeId": "gset79KMmt0", "audioUrl": "", "tag": "Mùa đông" },
+          { "id": "m12-3", "title": "All I Want For Christmas Is You", "artist": "Mariah Carey", "youtubeId": "aAkMkVFwAoo", "audioUrl": "", "tag": "Noel" },
+          { "id": "m12-4", "title": "Santa Tell Me", "artist": "Ariana Grande", "youtubeId": "nlR0MkrRklg", "audioUrl": "", "tag": "Lễ hội" },
+          { "id": "m12-5", "title": "Mistletoe", "artist": "Justin Bieber", "youtubeId": "LUjn3RpkcKY", "audioUrl": "", "tag": "Giáng sinh" }
+        ]
+      }
+    }
+  },
   "stats": {
-    "totalViews": 248,
-    "lastUpdated": "2026-09-28T16:46:26.787Z"
+    "totalViews": 0,
+    "lastUpdated": "2026-12-16T00:00:00.000Z"
   }
 }

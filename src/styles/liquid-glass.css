@@ -1,0 +1,261 @@
+/* Obsidian Liquid Glass Materiality, Atmospheric Background & Responsive Utilities */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+  transition: background-color 0.45s var(--ux-ease), color 0.35s var(--ux-ease);
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Layered Seasonal Aurora Background */
+.ambient-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(88px);
+  opacity: 0.92;
+  will-change: transform;
+  transition: background 1s var(--ux-ease);
+}
+
+.ambient-orb-a {
+  width: min(560px, 95vw);
+  height: min(460px, 80vw);
+  top: -12%;
+  left: -10%;
+  background: radial-gradient(circle at center, var(--aura-a), transparent 72%);
+  animation: orb-float-a 19s ease-in-out infinite alternate;
+}
+
+.ambient-orb-b {
+  width: min(520px, 90vw);
+  height: min(480px, 85vw);
+  top: 28%;
+  right: -14%;
+  background: radial-gradient(circle at center, var(--aura-b), transparent 72%);
+  animation: orb-float-b 23s ease-in-out infinite alternate;
+}
+
+.ambient-orb-c {
+  width: min(480px, 85vw);
+  height: min(420px, 75vw);
+  bottom: -14%;
+  left: 20%;
+  background: radial-gradient(circle at center, var(--aura-c), transparent 72%);
+  animation: orb-float-c 21s ease-in-out infinite alternate;
+}
+
+:root[data-theme="light"] .ambient-orb {
+  opacity: 0.7;
+  filter: blur(96px);
+}
+
+.ambient-grid {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 18%, black 35%, transparent 100%);
+}
+
+:root[data-theme="light"] .ambient-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 19, 26, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 19, 26, 0.035) 1px, transparent 1px);
+}
+
+@keyframes orb-float-a {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(42px, 30px, 0) scale(1.1); }
+}
+
+@keyframes orb-float-b {
+  0% { transform: translate3d(0, 0, 0) scale(1.04); }
+  100% { transform: translate3d(-38px, -28px, 0) scale(0.95); }
+}
+
+@keyframes orb-float-c {
+  0% { transform: translate3d(0, 0, 0) scale(0.98); }
+  100% { transform: translate3d(24px, -36px, 0) scale(1.08); }
+}
+
+/* Signature Apple iOS 26 Liquid Glass Surface */
+.liquid-card {
+  position: relative;
+  border-radius: 26px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  box-shadow:
+    inset 0 1px 0 var(--glass-specular-top),
+    inset 0 -14px 26px -18px var(--glass-specular-bottom),
+    inset 0 0 0 1px var(--glass-rim),
+    var(--glass-shadow);
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    transform 0.45s var(--ux-spring),
+    box-shadow 0.45s var(--ux-ease),
+    background 0.35s var(--ux-ease);
+}
+
+/* Top convex glass highlight band */
+.liquid-card::before {
+  content: "";
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 1px;
+  height: 36%;
+  border-radius: 24px 24px 50% 50%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0));
+  pointer-events: none;
+  z-index: 0;
+}
+
+:root[data-theme="light"] .liquid-card::before {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0));
+}
+
+/* Pointer-tracking specular caustic light */
+.liquid-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  background: radial-gradient(
+    300px 200px at var(--mx, 50%) var(--my, 10%),
+    rgba(255, 255, 255, 0.18),
+    transparent 68%
+  );
+  transition: opacity 0.35s var(--ux-ease);
+}
+
+:root[data-theme="light"] .liquid-card::after {
+  background: radial-gradient(
+    280px 180px at var(--mx, 50%) var(--my, 10%),
+    rgba(255, 255, 255, 0.65),
+    transparent 68%
+  );
+}
+
+.liquid-card:hover::after {
+  opacity: 1;
+}
+
+.liquid-card-interactive:hover {
+  box-shadow:
+    inset 0 1px 0 var(--glass-specular-top),
+    inset 0 -14px 26px -18px var(--glass-specular-bottom),
+    inset 0 0 0 1px var(--glass-rim-strong),
+    var(--glass-shadow);
+}
+
+.liquid-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Liquid Glass Pill / Chip */
+.liquid-pill {
+  position: relative;
+  border-radius: 999px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  box-shadow:
+    inset 0 1px 0 var(--glass-specular-top),
+    inset 0 0 0 1px var(--glass-rim),
+    0 14px 30px -18px rgba(0, 0, 0, 0.55);
+  transition: transform 0.35s var(--ux-spring), box-shadow 0.35s var(--ux-ease);
+}
+
+.liquid-pill:hover {
+  box-shadow:
+    inset 0 1px 0 var(--glass-specular-top),
+    inset 0 0 0 1px var(--glass-rim-strong),
+    0 18px 34px -18px rgba(0, 0, 0, 0.65);
+}
+
+.liquid-pill:active {
+  transform: scale(0.96);
+}
+
+/* Optional subtle SVG lens edge refraction on high-DPI desktop */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .liquid-lens-edge {
+    filter: url(#liquid-glass-refract);
+  }
+}
+
+/* Safe area padding for iOS notch / home indicator */
+.pb-dock-safe {
+  padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px));
+}
+
+.bottom-dock-safe {
+  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Custom sleek scrollbars */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-orb {
+    animation: none !important;
+  }
+  .liquid-card,
+  .liquid-pill {
+    transition-duration: 0.001ms !important;
+  }
+}
